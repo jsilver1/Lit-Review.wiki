@@ -4,4 +4,6 @@
 ### • Previous validation campaigns have uncovered power generation gains associated with wake steering, as well as reduced turbine loads. However the quantification of wake behaviors from yawed turbines needs more characterization.
 ### • This first of its kind campaign has been able to capture yawed wakes in high resolution...
 ### • The wakes in this study are coupled with met-tower instrumentation to quantify behavior in differing conditions.
-### • With the help of more real world data, models will be able to produce more accurately how wakes behave in various atmospheric conditions for both yawed and unyawed turbines.
+### • By using the gaussian model (cite paper that compared models and determined that gaussian was best), in conjunction with the met tower and scada data, we have been able to develop methodology to characterize how yawed wakes behave in the real world.
+### • Summarize results here.
+### • With the help of more validation campaigns like this one, models will be able to produce more accurately how wakes behave in various atmospheric conditions for both yawed and unyawed turbines.
