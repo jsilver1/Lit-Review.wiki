@@ -1,7 +1,6 @@
 # Intro
-### • Wind farms have a wake problem. Wake steering can help fix it.
-### • Models have shown that wind farm optimization is worth pursuing, but real world validation will be essential for implementation.
-### • Previous validation campaigns have uncovered power generation gains associated with wake steering, as well as reduced turbine loads. However the quantification of wake behaviors from yawed turbines needs more characterization.
+### • Wind farms have a wake problem. Wake steering can help fix it. Models have shown that wind farm optimization is worth pursuing, but real world validation will be essential for implementation.
+### • Previous wake steering validation campaigns have uncovered power generation gains (cite and list numbers) and reduced turbine loads (cite and list numbers). However the quantification of wake behaviors from yawed turbines needs more characterization.
 ### • This first of its kind campaign has been able to capture yawed wakes in high resolution...
 ### • The wakes in this study are coupled with met-tower instrumentation to quantify behavior in differing conditions.
 ### • By using the gaussian model (cite paper that compared models and determined that gaussian was best), in conjunction with the met tower and scada data, we have been able to develop methodology to characterize how yawed wakes behave in the real world.
